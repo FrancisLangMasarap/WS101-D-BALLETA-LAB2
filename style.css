@@ -1,0 +1,257 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background-color: #dfdfdf;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: #2E354D;
+    color: #fafafa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    height: 30vh;
+    position: relative;
+}
+
+.header-meta {
+    margin-top: 70px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.header-meta h2 {
+    font-size: 1rem;
+}
+
+.profile {
+    background-color: gray;
+    border: 8px solid white;
+    border-radius: 50%;
+    height: 200px;
+    width: 200px;
+    position: relative;
+    overflow: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+nav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(300px, 1fr));
+    gap: 100px
+}
+
+nav>div {
+    width: 100%;
+    font-size: 1.2rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    height: 120px;
+    padding: 20px 10px 10px 40px;
+    border-bottom: 8px solid white;
+}
+
+nav>div:first-child {
+    border-right: 8px solid white;
+    border-bottom-right-radius: 100px;
+}
+
+nav>div:last-child {
+    padding-left: 100px;
+    border-left: 8px solid white;
+    border-bottom-left-radius: 100px;
+}
+
+.meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 80%;
+}
+
+svg {
+    fill: #2E354D;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    flex: 1;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    gap: 20px;
+}
+
+.section-meta {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.label {
+    width: 100%;
+    padding-left: 5px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #333;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+ul {
+    list-style-position: inside;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+footer {
+    background-color: #2E354D;
+    height: 5vh;
+    width: 100%;
+}
+
+#skills {
+    list-style: none;
+}
+
+#skills li {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.meta-session {
+    display: flex;
+    justify-content: space-between;
+}
+
+.meta-range {
+    background-color: #33333362;
+    height: 10px;
+    width: 100%;
+}
+
+.range {
+    animation: load 1s ease-in;
+}
+
+#skill-1 .range {
+    transition: all .1s ease-in;
+    background-color: #2E354D;
+    height: 100%;
+    width: 40%;
+}
+
+#skill-2 .range {
+    background-color: #2E354D;
+    height: 100%;
+    width: 50%;
+}
+
+#skill-3 .range {
+    background-color: #2E354D;
+    height: 100%;
+    width: 50%;
+}
+
+@keyframes load {
+    0% {
+        width: 0%;
+    }
+
+    50% {
+        width: 70%;
+    }
+
+    100% {
+        width: 50%;
+    }
+}
+
+@media screen and (max-width: 830px) {
+
+    nav {
+        grid-template-columns: repeat(2, minmax(100px, 1fr));
+        gap: 10px;
+
+        >div {
+            font-size: .9rem;
+        }
+    }
+
+    main {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media screen and (max-width: 650px) {
+    header {
+        padding: 20px;
+        justify-content: space-between;
+        flex-wrap: nowrap;
+        gap: 10px;
+    }
+
+    .header-meta {
+        display: flex;
+        margin: unset;
+        flex-direction: column;
+        align-items: baseline;
+        text-align: left;
+        width: auto;
+        gap: 10px;
+    }
+
+    .header-meta h2 {
+        font-size: .8rem;
+    }
+
+    .profile {
+        background-color: gray;
+        border: 8px solid white;
+        border-radius: 50%;
+        height: 200px;
+        width: 200px;
+        overflow: hidden;
+    }
+
+    nav {
+        grid-template-columns: 1fr;
+        gap: 0;
+        padding: 10px;
+    }
+
+    nav>div:first-child,
+    nav>div:last-child {
+        height: auto;
+        gap: 10px;
+        padding: 5px 20px;
+        border: none;
+    }
+    .meta {
+        width: 100%;
+    }
+}
